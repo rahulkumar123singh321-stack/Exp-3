@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form class="registration-form">
+            <h1>Event Registration</h1>
+            <p class="subtitle">Join us for our community event</p>
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="event">Select Event</label>
+                <select id="event" name="event" required>
+                    <option value="">Choose an event...</option>
+                    <option value="workshop">Community Workshop</option>
+                    <option value="seminar">Educational Seminar</option>
+                    <option value="meetup">Social Meetup</option>
+                    <option value="fundraiser">Charity Fundraiser</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Meal Preferences</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="meal" value="vegetarian">
+                        <span>Vegetarian</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="meal" value="vegan">
+                        <span>Vegan</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="meal" value="gluten-free">
+                        <span>Gluten-free</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Additional Comments</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn btn-primary">Register Now</button>
+                <button type="reset" class="btn btn-secondary">Clear Form</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
